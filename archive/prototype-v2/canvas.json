@@ -1,0 +1,285 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-10-08T18:43:02Z"
+  },
+  "title": "MyUang",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 1900,
+      "title": "MyUang · Design system v2"
+    },
+    "A1-Splash.dc.html": {
+      "x": 1480,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "MyUang",
+      "is_interactive": true
+    },
+    "A2-Onboarding-Masalah.dc.html": {
+      "x": 1950,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "Kenali uangmu",
+      "is_interactive": true
+    },
+    "A3-Onboarding-Solusi.dc.html": {
+      "x": 2420,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "Rencanakan keinginan",
+      "is_interactive": true
+    },
+    "A4-Onboarding-Fitur.dc.html": {
+      "x": 2890,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "Tumbuh bersama",
+      "is_interactive": true
+    },
+    "A5-Pilih-Peran.dc.html": {
+      "x": 3360,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "Pilih ruangmu",
+      "is_interactive": true
+    },
+    "A6-Akun-Orang-Tua.dc.html": {
+      "x": 3830,
+      "y": 300,
+      "w": 390,
+      "h": 844,
+      "title": "Ruang orang tua",
+      "is_interactive": true
+    },
+    "B1-Ortu-Beranda.dc.html": {
+      "x": 1480,
+      "y": 1564,
+      "w": 390,
+      "h": 844,
+      "title": "Beranda keluarga",
+      "is_interactive": true
+    },
+    "B2-Ortu-Kirim-Uang.dc.html": {
+      "x": 1950,
+      "y": 1564,
+      "w": 390,
+      "h": 844,
+      "title": "Rencana uang saku",
+      "is_interactive": true
+    },
+    "B3-Ortu-Batas.dc.html": {
+      "x": 2420,
+      "y": 1564,
+      "w": 390,
+      "h": 844,
+      "title": "Anggaran mingguan",
+      "is_interactive": true
+    },
+    "B4-Ortu-Persetujuan.dc.html": {
+      "x": 2890,
+      "y": 1564,
+      "w": 390,
+      "h": 844,
+      "title": "Ruang diskusi",
+      "is_interactive": true
+    },
+    "C1-Anak-Beranda.dc.html": {
+      "x": 1480,
+      "y": 2828,
+      "w": 390,
+      "h": 844,
+      "title": "Beranda Raka",
+      "is_interactive": true
+    },
+    "C2-Anak-Target.dc.html": {
+      "x": 1950,
+      "y": 2828,
+      "w": 390,
+      "h": 844,
+      "title": "Target impian",
+      "is_interactive": true
+    },
+    "C3-Anak-Tugas.dc.html": {
+      "x": 2420,
+      "y": 2828,
+      "w": 390,
+      "h": 844,
+      "title": "Kebiasaan baik",
+      "is_interactive": true
+    },
+    "C4-Anak-Kuis.dc.html": {
+      "x": 2890,
+      "y": 2828,
+      "w": 390,
+      "h": 844,
+      "title": "Belajar sebentar",
+      "is_interactive": true
+    },
+    "D1-Saldo-Tidak-Cukup.dc.html": {
+      "x": 1480,
+      "y": 4092,
+      "w": 390,
+      "h": 844,
+      "title": "Kalau aku beli ini?",
+      "is_interactive": true
+    },
+    "D2-Menunggu-Persetujuan.dc.html": {
+      "x": 1950,
+      "y": 4092,
+      "w": 390,
+      "h": 844,
+      "title": "Rencana pembelian",
+      "is_interactive": true
+    },
+    "D3-Transaksi-Berhasil.dc.html": {
+      "x": 2420,
+      "y": 4092,
+      "w": 390,
+      "h": 844,
+      "title": "Catatan tersimpan",
+      "is_interactive": true
+    },
+    "D4-Ortu-Laporan.dc.html": {
+      "x": 2890,
+      "y": 4092,
+      "w": 390,
+      "h": 844,
+      "title": "Cerita uangmu",
+      "is_interactive": true
+    },
+    "Infografis-A4.dc.html": {
+      "x": 1480,
+      "y": 6520,
+      "w": 794,
+      "h": 1123,
+      "title": "Infografis MyUang · A4"
+    },
+    "E1-Catat-Uang.dc.html": {
+      "x": 1010,
+      "y": 5356,
+      "w": 390,
+      "h": 844,
+      "title": "Catat uang",
+      "is_interactive": true
+    },
+    "E2-Cocokkan-Uang.dc.html": {
+      "x": 1480,
+      "y": 5356,
+      "w": 390,
+      "h": 844,
+      "title": "Cocokkan uang",
+      "is_interactive": true
+    },
+    "E3-Riwayat-Catatan.dc.html": {
+      "x": 1950,
+      "y": 5356,
+      "w": 390,
+      "h": 844,
+      "title": "Riwayat catatan",
+      "is_interactive": true
+    },
+    "E4-Akun.dc.html": {
+      "x": 2420,
+      "y": 5356,
+      "w": 390,
+      "h": 844,
+      "title": "Akun keluarga",
+      "is_interactive": true
+    },
+    "A7-Gabung-Anak.dc.html": {
+      "x": 2890,
+      "y": 5356,
+      "w": 390,
+      "h": 844,
+      "title": "Gabung keluarga",
+      "is_interactive": true
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "A1-Splash.dc.html",
+    "A2-Onboarding-Masalah.dc.html",
+    "A3-Onboarding-Solusi.dc.html",
+    "A4-Onboarding-Fitur.dc.html",
+    "A5-Pilih-Peran.dc.html",
+    "A6-Akun-Orang-Tua.dc.html",
+    "B1-Ortu-Beranda.dc.html",
+    "B2-Ortu-Kirim-Uang.dc.html",
+    "B3-Ortu-Batas.dc.html",
+    "B4-Ortu-Persetujuan.dc.html",
+    "C1-Anak-Beranda.dc.html",
+    "C2-Anak-Target.dc.html",
+    "C3-Anak-Tugas.dc.html",
+    "C4-Anak-Kuis.dc.html",
+    "D1-Saldo-Tidak-Cukup.dc.html",
+    "D2-Menunggu-Persetujuan.dc.html",
+    "D3-Transaksi-Berhasil.dc.html",
+    "D4-Ortu-Laporan.dc.html",
+    "Infografis-A4.dc.html",
+    "E1-Catat-Uang.dc.html",
+    "E2-Cocokkan-Uang.dc.html",
+    "E3-Riwayat-Catatan.dc.html",
+    "E4-Akun.dc.html",
+    "A7-Gabung-Anak.dc.html"
+  ],
+  "notes": {
+    "batchA": {
+      "x": 1480,
+      "y": 0,
+      "text": "Batch A · Masuk aplikasi",
+      "kind": "title1",
+      "maxW": 2740
+    },
+    "batchB": {
+      "x": 1480,
+      "y": 1264,
+      "text": "Batch B · Kesepakatan keluarga",
+      "kind": "title1",
+      "maxW": 1800
+    },
+    "batchC": {
+      "x": 1480,
+      "y": 2528,
+      "text": "Batch C · Sisi anak",
+      "kind": "title1",
+      "maxW": 1800
+    },
+    "batchD": {
+      "x": 1480,
+      "y": 3792,
+      "text": "Batch D · Rencana & refleksi",
+      "kind": "title1",
+      "maxW": 1800
+    },
+    "alurDemo": {
+      "x": 0,
+      "y": 4020,
+      "w": 440,
+      "fill": "green",
+      "size": "m",
+      "text": "MyUang v2 · Catat, rencanakan, bertumbuh\n\n1. Pengenalan → Pilih ruang → Jelajahi keluarga contoh\n2. Anak: Beranda → Catat uang / Simulasi / Cocokkan uang\n3. Target: Alokasikan → Pisahkan di luar aplikasi → Konfirmasi tersimpan\n4. Orang tua: Rencana uang saku → Anggaran → Ruang diskusi → Cerita uang\n5. Buka index.html untuk prototipe responsif dengan penyimpanan lokal."
+    },
+    "batchE": {
+      "x": 1480,
+      "y": 5056,
+      "text": "Batch E · Catat & kenali uangmu",
+      "kind": "title1",
+      "maxW": 2400
+    }
+  },
+  "designSystems": []
+}

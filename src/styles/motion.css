@@ -1,0 +1,65 @@
+@media screen and (prefers-reduced-motion: no-preference) {
+  .page-heading,
+  .dialog[open],
+  .toast {
+    animation: surface-arrive 240ms cubic-bezier(0.2, 0.75, 0.25, 1) backwards;
+  }
+
+  [data-reveal='waiting']:not(:focus-within) {
+    opacity: 0;
+  }
+
+  [data-reveal='visible'] {
+    animation: unfold-panel 520ms cubic-bezier(0.18, 0.82, 0.24, 1) backwards;
+  }
+
+  [data-reveal='visible'] .progress > span {
+    transform-origin: left;
+    animation: grow-progress 720ms cubic-bezier(0.18, 0.82, 0.24, 1) 100ms backwards;
+  }
+
+  [data-reveal]:focus-within {
+    animation: none;
+  }
+
+  .dashboard-actions a > svg {
+    transition: translate 180ms ease-out;
+  }
+
+  .dashboard-actions a:is(:hover, :focus-visible) > svg {
+    translate: 2px -2px;
+  }
+}
+
+@keyframes surface-arrive {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes unfold-panel {
+  from {
+    opacity: 0.12;
+    translate: 0 16px;
+    clip-path: inset(0 0 12% 0 round 18px);
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+    clip-path: inset(0 0 0 0 round 0);
+  }
+}
+
+@keyframes grow-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

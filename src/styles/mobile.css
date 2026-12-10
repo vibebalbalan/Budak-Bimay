@@ -1,0 +1,20 @@
+@media (max-width: 760px) {
+  .field input,
+  .field select,
+  .field textarea,
+  .history-controls .field input,
+  .history-controls .field select {
+    font-size: 16px;
+  }
+  .money-input input {
+    font-size: 28px;
+  }
+  .budget-category .money-input input {
+    font-size: 19px;
+  }
+}
+@media (max-width: 360px) {
+  .budget-category .money-input input {
+    font-size: 25px;
+  }
+}

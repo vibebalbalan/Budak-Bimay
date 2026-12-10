@@ -1,0 +1,121 @@
+.activity-deck {
+  min-width: 0;
+}
+.activity-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.activity-heading h2 {
+  font: 750 clamp(18px, 2.5vw, 24px) / 1.25 var(--heading);
+}
+.activity-choices {
+  display: none;
+}
+.activity-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.activity-card {
+  --accent: #28583d;
+  --wash: #e5f0dc;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(16px, 2vw, 24px);
+  gap: 7px;
+  min-width: 0;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.activity-tone-1 {
+  --accent: #76502d;
+  --wash: #f6ead9;
+}
+.activity-tone-2 {
+  --accent: #205d59;
+  --wash: #deefeb;
+}
+.activity-card:focus-visible {
+  outline-offset: -3px;
+}
+.activity-stamp {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  margin-bottom: 5px;
+  color: var(--accent);
+  background: var(--wash);
+}
+.activity-card h3 {
+  font: 750 clamp(17px, 2vw, 21px) / 1.25 var(--heading);
+}
+.activity-card p {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.activity-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 14px;
+}
+@media (hover: hover) {
+  .activity-card:hover {
+    border-color: var(--accent);
+  }
+}
+@media (max-width: 900px) {
+  .activity-choices {
+    display: flex;
+    gap: 4px;
+    padding: 3px;
+    margin-bottom: 8px;
+    border-radius: 14px;
+    background: #e9ede4;
+  }
+  .activity-choices button {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    border: 0;
+    border-radius: 11px;
+    background: transparent;
+    color: var(--forest);
+    font: 650 13px/1.25 var(--heading);
+  }
+  .activity-choices button[aria-pressed='true'] {
+    background: var(--forest);
+    color: white;
+  }
+  .activity-track {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .activity-track::-webkit-scrollbar {
+    display: none;
+  }
+  .activity-card {
+    scroll-snap-align: start;
+  }
+}
